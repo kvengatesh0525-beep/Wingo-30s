@@ -1,9 +1,10 @@
-import requests
+hereimport requests
 import time
+import os
 
 # ===== CONFIG =====
-BOT_TOKEN = "7780560232:AAFv2NS0cQxTLmBQkY7_8HX_rVG4trXf7I0"
-CHANNEL_ID = -1003812831691
+BOT_TOKEN = os.environ.get("7780560232:AAFv2NS0cQxTLmBQkY7_8HX_rVG4trXf7I0")
+CHANNEL_ID = int(os.environ.get("1003812831691"))
 SEND_URL = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 
 current_api = "https://draw.ar-lottery01.com/WinGo/WinGo_30S.json"
